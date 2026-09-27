@@ -19,7 +19,7 @@ ____
 - 🤖 ➢ Reviving my old discord music bot i made when i was 13 ! 
 
 
-- 🛠️ㅤ ➢ ㅤi useㅤ VMCodium for my most of my coding unless its Java then i use Apache NetBeans and for game creation i use GODOT
+- 🛠️ㅤ ➢ ㅤi useㅤ VSCodium for my most of my coding unless its Java then i use Apache NetBeans and for game creation i use GODOT
 
 
 - 💭 ➢ i hope to advance my knowledge in networking and programming
