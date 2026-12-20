@@ -16,7 +16,7 @@ ____
 - 🧠 ➢ i have skills in Networking, Programming and hardware 
 
 
-- 🤖 ➢ Reviving my old discord music bot i made when i was 13 ! 
+- 🤖 ➢ making roblox gam
 
 
 - 🛠️ㅤ ➢ ㅤi useㅤ VSCodium for my most of my coding unless its Java then i use Apache NetBeans and for game creation i use GODOT
@@ -58,7 +58,7 @@ i dont post much tho (¬‿¬)
 
 [**Good Threads**](https://goodthread.notion.site/Good-Threads-8b810802240a4455a343e0a2c6bbe53a) 
 
-[**A WEBSITE ABOUT CATS**](https://catwebb.netlify.app/) *slow revival process*
+[**F!GHT**]() 
 
 **GodKin** ( not really MY project but its something i work on with a team, no link yet )
 
