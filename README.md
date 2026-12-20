@@ -16,7 +16,7 @@ ____
 - 🧠 ➢ i have skills in Networking, Programming and hardware 
 
 
-- 🤖 ➢ making roblox gam
+- 🤖 ➢ making a roblox fighting game
 
 
 - 🛠️ㅤ ➢ ㅤi useㅤ VSCodium for my most of my coding unless its Java then i use Apache NetBeans and for game creation i use GODOT
