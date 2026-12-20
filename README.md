@@ -7,7 +7,7 @@ ____
 
 
 
-- 📝ㅤ ➢ ㅤI’m currently studying a Diploma of I.T
+- 📝ㅤ ➢ i have my Diploma of I.T and waiting to move on to my Associate Degree in I.T
 
 
 - 🧑‍💻 ➢ the main coding langs i use atm are. Python, Java, HTML/CSS ( ik it isnt a coding lang shut up )
