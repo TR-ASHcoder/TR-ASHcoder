@@ -54,11 +54,11 @@ i dont post much tho (¬‿¬)
 # 🏃 My running projects:
 *(i have over like 80 projects but these are the main ones)*
 
-[**MpFree**]() 
+[**MpFree**](https://github.com/TR-ASHcoder/MpFree.) 
 
 [**Good Threads**](https://goodthread.notion.site/Good-Threads-443a298b939c80e0880fd2cb155c80f2)
 
-[**F!GHT**]() 
+[**F!GHT**](https://www.roblox.com/games/105305926416919/F-GHT) 
 
 **GodKin** ( not really MY project but its something i work on with a team, no link yet )
 
