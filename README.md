@@ -56,7 +56,7 @@ i dont post much tho (¬‿¬)
 
 [**MpFree**]() 
 
-[**Good Threads**](https://goodthread.notion.site/Good-Threads-8b810802240a4455a343e0a2c6bbe53a) 
+[**Good Threads**]([https://goodthread.notion.site/Good-Threads-8b810802240a4455a343e0a2c6bbe53a](https://goodthread.notion.site/Good-Threads-443a298b939c80e0880fd2cb155c80f2)) 
 
 [**F!GHT**]() 
 
